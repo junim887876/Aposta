@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-01T01:01:01.070979+00:00",
-  "hora_local_pc": "30/11/2026 22:01:01",
+  "timestamp": "2026-12-01T03:00:35.417333+00:00",
+  "hora_local_pc": "01/12/2026 00:00:35",
   "django_ok": true,
   "status_robo": "Busca concluída",
-  "ucs_pendentes": 2,
+  "ucs_pendentes": 7,
   "intervalo_horas": 2
 }
