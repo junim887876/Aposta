@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-10T15:23:47.956806+00:00",
-  "hora_local_pc": "10/12/2026 12:23:47",
+  "timestamp": "2026-12-10T15:25:12.127248+00:00",
+  "hora_local_pc": "10/12/2026 12:25:12",
   "django_ok": true,
-  "status_robo": "Erro IMAP: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+  "status_robo": "Busca concluída",
   "ucs_pendentes": 9,
   "intervalo_horas": 2
 }
